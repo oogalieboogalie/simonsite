@@ -1,6 +1,7 @@
 
 import React, { useState } from 'react';
 import { Project } from '../types';
+import ImageUpload from './ImageUpload';
 
 interface ManageProjectsProps {
   projects: Project[];
@@ -25,6 +26,10 @@ const ManageProjects: React.FC<ManageProjectsProps> = ({ projects, setProjects }
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
+    setFormData(prev => ({ ...prev, [name]: value }));
+  };
+
+  const handleImageChange = (name: string, value: string) => {
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
@@ -80,7 +85,7 @@ const ManageProjects: React.FC<ManageProjectsProps> = ({ projects, setProjects }
                 <form onSubmit={handleSubmit} className="space-y-4">
                     <InputField name="title" label="Tytuł" value={formData.title} onChange={handleInputChange} />
                     <TextAreaField name="description" label="Opis" value={formData.description} onChange={handleInputChange} />
-                    <InputField name="imageUrl" label="URL Obrazka" value={formData.imageUrl} onChange={handleInputChange} />
+                    <ImageUpload name="imageUrl" label="Obrazek Projektu" value={formData.imageUrl} onChange={handleImageChange} />
                     <InputField name="tags" label="Tagi (oddzielone przecinkami)" value={formData.tags} onChange={handleInputChange} />
                     <InputField name="liveSiteUrl" label="URL Strony Live" value={formData.liveSiteUrl} onChange={handleInputChange} />
                     <InputField name="sourceCodeUrl" label="URL Kodu Źródłowego" value={formData.sourceCodeUrl} onChange={handleInputChange} />
