@@ -21,10 +21,10 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
         </div>
         <div className="flex space-x-4 mt-6">
           <a href={project.liveSiteUrl} target="_blank" rel="noopener noreferrer" className="flex-1 text-center bg-red-600 text-white font-semibold py-2 px-4 rounded-md hover:bg-red-700 transition-colors duration-300">
-            View Details
+            Zobacz szczegóły
           </a>
           <a href={project.sourceCodeUrl} target="_blank" rel="noopener noreferrer" className="flex-1 text-center bg-gray-700 text-gray-200 font-semibold py-2 px-4 rounded-md hover:bg-gray-600 transition-colors duration-300">
-            Read Excerpt
+            Przeczytaj fragment
           </a>
         </div>
       </div>

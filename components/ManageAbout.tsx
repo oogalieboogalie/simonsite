@@ -25,7 +25,7 @@ const ManageAbout: React.FC<ManageAboutProps> = ({ aboutData, setAboutData }) =>
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setAboutData(formData);
-    setStatus('About information saved successfully!');
+    setStatus('Informacje zapisane pomyślnie!');
     setTimeout(() => setStatus(''), 3000);
   };
   
@@ -45,13 +45,13 @@ const ManageAbout: React.FC<ManageAboutProps> = ({ aboutData, setAboutData }) =>
 
   return (
     <div>
-      <h2 className="text-2xl font-bold mb-6">Edit About Information</h2>
+      <h2 className="text-2xl font-bold mb-6">Edytuj Informacje 'O Mnie'</h2>
       <form onSubmit={handleSubmit} className="space-y-6">
-        <InputField name="name" label="Creator Name" />
-        <InputField name="headline" label="Headline" />
-        <InputField name="tagline" label="Tagline" />
+        <InputField name="name" label="Nazwa Twórcy" />
+        <InputField name="headline" label="Nagłówek" />
+        <InputField name="tagline" label="Slogan" />
         <div>
-          <label htmlFor="bio" className="block text-sm font-medium text-gray-700 dark:text-gray-300">Biography</label>
+          <label htmlFor="bio" className="block text-sm font-medium text-gray-700 dark:text-gray-300">Biografia</label>
           <textarea
             id="bio"
             name="bio"
@@ -62,7 +62,7 @@ const ManageAbout: React.FC<ManageAboutProps> = ({ aboutData, setAboutData }) =>
           />
         </div>
 
-        <h3 className="text-lg font-medium pt-4 border-t border-gray-200 dark:border-gray-700">Social Media Links</h3>
+        <h3 className="text-lg font-medium pt-4 border-t border-gray-200 dark:border-gray-700">Linki do Mediów Społecznościowych</h3>
         <div className="space-y-4">
           {formData.socialLinks.map((link, index) => (
             <div key={link.id}>
@@ -83,7 +83,7 @@ const ManageAbout: React.FC<ManageAboutProps> = ({ aboutData, setAboutData }) =>
             type="submit"
             className="inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 dark:focus:ring-offset-gray-800"
           >
-            Save Changes
+            Zapisz Zmiany
           </button>
           {status && <p className="text-sm text-green-600 dark:text-green-400">{status}</p>}
         </div>

@@ -47,10 +47,10 @@ const AdminDashboard: React.FC<AdminDashboardProps> = (props) => {
     <div className="min-h-screen bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
       <header className="bg-white dark:bg-gray-800 shadow-md">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
-          <h1 className="text-xl font-bold">Admin Dashboard</h1>
+          <h1 className="text-xl font-bold">Panel Administratora</h1>
           <div>
-            <Link to="/" className="text-sm text-indigo-600 dark:text-indigo-400 hover:underline mr-4">View Site</Link>
-            <button onClick={props.onLogout} className="text-sm bg-red-500 text-white px-3 py-1 rounded-md hover:bg-red-600">Logout</button>
+            <Link to="/" className="text-sm text-indigo-600 dark:text-indigo-400 hover:underline mr-4">Zobacz Stronę</Link>
+            <button onClick={props.onLogout} className="text-sm bg-red-500 text-white px-3 py-1 rounded-md hover:bg-red-600">Wyloguj</button>
           </div>
         </div>
       </header>
@@ -58,9 +58,9 @@ const AdminDashboard: React.FC<AdminDashboardProps> = (props) => {
       <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="mb-8">
           <div className="flex space-x-2 border-b border-gray-200 dark:border-gray-700 pb-4">
-            <TabButton tab="about" label="Manage About"/>
-            <TabButton tab="projects" label="Manage Projects"/>
-            <TabButton tab="blog" label="Manage Blog Posts"/>
+            <TabButton tab="about" label="Zarządzaj 'O mnie'"/>
+            <TabButton tab="projects" label="Zarządzaj Projektami"/>
+            <TabButton tab="blog" label="Zarządzaj Wpisami"/>
           </div>
         </div>
         

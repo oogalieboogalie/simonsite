@@ -11,8 +11,8 @@ const BlogSection: React.FC<BlogSectionProps> = ({ posts, onPostSelect }) => {
   return (
     <section id="blog" className="py-20 md:py-28">
       <div className="text-center mb-16">
-        <h2 className="text-3xl md:text-4xl font-bold text-white">Dispatches from the Desk</h2>
-        <p className="text-lg text-gray-400 mt-4 max-w-2xl mx-auto">Musings on the craft of storytelling, suspense, and the shadows in between.</p>
+        <h2 className="text-3xl md:text-4xl font-bold text-white">Zapiski zza Biurka</h2>
+        <p className="text-lg text-gray-400 mt-4 max-w-2xl mx-auto">Przemyślenia na temat rzemiosła opowiadania historii, napięcia i cieni pomiędzy.</p>
       </div>
       <div className="space-y-12">
         {posts.map(post => (

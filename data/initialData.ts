@@ -2,9 +2,9 @@ import { AboutData, BlogPost, Project } from '../types';
 
 export const INITIAL_ABOUT_DATA: AboutData = {
   name: "SiMon",
-  headline: "I Write The Stories That Keep You Up At Night.",
-  tagline: "Specializing in crime drama and psychological thrillers.",
-  bio: "By day, I'm a storyteller. By night, I'm exploring the labyrinth of the human mind, crafting intricate plots where every character has a secret and every shadow hides a clue. My passion is building worlds of suspense that challenge readers to question everything they think they know.",
+  headline: "Piszę Historie, Które Nie Dadzą Ci Spać.",
+  tagline: "Specjalizuję się w dramatach kryminalnych i thrillerach psychologicznych.",
+  bio: "Za dnia jestem gawędziarzem. Nocą eksploruję labirynty ludzkiego umysłu, tworząc zawiłe intrygi, w których każda postać ma sekret, a każdy cień kryje wskazówkę. Moją pasją jest budowanie światów pełnych napięcia, które zmuszają czytelników do kwestionowania wszystkiego, co wydaje im się, że wiedzą.",
   socialLinks: [
     { id: '1', platform: 'Twitter', url: '#' },
     { id: '2', platform: 'LinkedIn', url: '#' },
@@ -16,37 +16,37 @@ export const INITIAL_ABOUT_DATA: AboutData = {
 export const INITIAL_PROJECTS: Project[] = [
   {
     id: '1',
-    title: 'Case File: The Crimson Cipher',
-    description: 'A novella script for an interactive experience where the audience deciphers clues to catch a serial killer.',
+    title: 'Akta Sprawy: Karmazynowy Szyfr',
+    description: 'Scenariusz noweli do interaktywnego doświadczenia, w którym publiczność rozszyfrowuje wskazówki, by schwytać seryjnego mordercę.',
     imageUrl: 'https://picsum.photos/seed/noir1/600/400',
-    tags: ['Screenplay', 'Interactive Fiction', 'Mystery'],
+    tags: ['Scenariusz', 'Interaktywna Fikcja', 'Tajemnica'],
     liveSiteUrl: '#',
     sourceCodeUrl: '#',
   },
   {
     id: '2',
-    title: 'Character Study: Detective Harding',
-    description: 'A deep-dive into the psyche of a burnt-out detective for an upcoming television pilot.',
+    title: 'Studium Postaci: Detektyw Harding',
+    description: 'Głęboka analiza psychiki wypalonego detektywa na potrzeby nadchodzącego pilota serialu telewizyjnego.',
     imageUrl: 'https://picsum.photos/seed/detective/600/400',
-    tags: ['Character Arc', 'TV Pilot', 'Noir'],
+    tags: ['Rozwój Postaci', 'Pilot TV', 'Noir'],
     liveSiteUrl: '#',
     sourceCodeUrl: '#',
   },
   {
     id: '3',
-    title: 'Plot Outline: Echoes of the Past',
-    description: 'A mind-bending plot for a feature film where a cold case from the 80s haunts a modern-day family.',
+    title: 'Zarys Fabuły: Echa Przeszłości',
+    description: 'Zaskakująca fabuła filmu fabularnego, w którym nierozwiązana sprawa z lat 80. nawiedza współczesną rodzinę.',
     imageUrl: 'https://picsum.photos/seed/mystery/600/400',
-    tags: ['Feature Film', 'Thriller', 'Plotting'],
+    tags: ['Film Fabularny', 'Thriller', 'Fabuła'],
     liveSiteUrl: '#',
     sourceCodeUrl: '#',
   },
     {
     id: '4',
-    title: 'World-Building: The Neon Docks',
-    description: 'Concept and lore for a rain-slicked, futuristic city that serves as the backdrop for a new novel series.',
+    title: 'Światotwórstwo: Neonowe Doki',
+    description: 'Koncepcja i historia ociekającego deszczem, futurystycznego miasta, które służy jako tło dla nowej serii powieści.',
     imageUrl: 'https://picsum.photos/seed/cityscape/600/400',
-    tags: ['Novel', 'World-Building', 'Sci-Fi Noir'],
+    tags: ['Powieść', 'Światotwórstwo', 'Sci-Fi Noir'],
     liveSiteUrl: '#',
     sourceCodeUrl: '#',
   },
@@ -55,59 +55,59 @@ export const INITIAL_PROJECTS: Project[] = [
 export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     id: '1',
-    title: 'The Anatomy of a Perfect Plot Twist',
+    title: 'Anatomia Idealnego Zwrotu Akcji',
     featuredImageUrl: 'https://picsum.photos/seed/crime/800/400',
-    publishDate: 'Oct 12, 2025',
+    publishDate: '12 Paź, 2025',
     readTime: 6,
-    excerpt: 'A great twist isn\'t just a surprise; it\'s an inevitability the audience never saw coming. Let\'s dissect the mechanics of misdirection, foreshadowing, and the art of the reveal.',
+    excerpt: 'Świetny zwrot akcji to nie tylko niespodzianka; to nieuchronność, której publiczność nigdy się nie spodziewała. Przeanalizujmy mechanikę mylenia tropów, zapowiedzi i sztukę odkrywania prawdy.',
     content: `
-      <h2>More Than a Surprise</h2>
-      <p>Anyone can write a surprise ending. The villain is the hero's long-lost sibling. It was all a dream. The challenge is crafting a twist that, upon reflection, feels earned and inevitable. It should re-contextualize the entire story, making the audience want to immediately start over to see the clues they missed.</p>
-      <h3>The Pillars of a Great Twist:</h3>
+      <h2>Więcej niż Niespodzianka</h2>
+      <p>Każdy może napisać zaskakujące zakończenie. Złoczyńca jest dawno zaginionym bratem bohatera. To wszystko było snem. Wyzwaniem jest stworzenie zwrotu akcji, który po namyśle wydaje się zasłużony i nieunikniony. Powinien on na nowo zinterpretować całą historię, sprawiając, że publiczność natychmiast zechce zacząć od nowa, by dostrzec wskazówki, które przegapiła.</p>
+      <h3>Filary Wielkiego Zwrotu Akcji:</h3>
       <ul>
-        <li><strong>Foreshadowing:</strong> Subtle clues must be seeded throughout the narrative. They shouldn't be obvious, but they must be present.</li>
-        <li><strong>Misdirection:</strong> Guide the audience's assumptions down the wrong path. Make them confident in a false conclusion. The most effective red herrings are characters or plot points that seem vitally important but are ultimately distractions from the real truth.</li>
-        <li><strong>The Reveal:</strong> The moment the truth comes to light. It must be delivered with impact, answer lingering questions, and raise new, more profound ones.</li>
+        <li><strong>Zapowiedź:</strong> Subtelne wskazówki muszą być zasiane w całej narracji. Nie powinny być oczywiste, ale muszą być obecne.</li>
+        <li><strong>Mylenie tropów:</strong> Poprowadź założenia publiczności w złym kierunku. Spraw, by byli pewni fałszywego wniosku. Najskuteczniejsze fałszywe tropy to postacie lub wątki fabularne, które wydają się niezwykle ważne, ale ostatecznie odwracają uwagę od prawdziwej prawdy.</li>
+        <li><strong>Odkrycie:</strong> Moment, w którym prawda wychodzi na jaw. Musi być dostarczony z impetem, odpowiadać na nurtujące pytania i stawiać nowe, głębsze.</li>
       </ul>
-      <p>A successful twist doesn't just shock; it satisfies a deeper narrative craving for order and revelation, even in a world of chaos.</p>
+      <p>Udany zwrot akcji nie tylko szokuje; zaspokaja głębsze pragnienie narracyjnego porządku i objawienia, nawet w świecie chaosu.</p>
     `,
   },
   {
     id: '2',
-    title: 'Building Suspense: A Writer\'s Toolkit',
+    title: 'Budowanie Napięcia: Narzędziownik Pisarza',
     featuredImageUrl: 'https://picsum.photos/seed/shadow/800/400',
-    publishDate: 'Sep 28, 2025',
+    publishDate: '28 Wrz, 2025',
     readTime: 4,
-    excerpt: 'Suspense isn\'t about what\'s happening; it\'s about what might happen. It\'s the gap between expectation and outcome. Here are a few tools I use to stretch that tension to its breaking point.',
+    excerpt: 'Napięcie nie polega na tym, co się dzieje; polega na tym, co może się wydarzyć. To przepaść między oczekiwaniem a wynikiem. Oto kilka narzędzi, których używam, by rozciągnąć to napięcie do granic możliwości.',
     content: `
-      <h2>The Art of Tension</h2>
-      <p>Alfred Hitchcock famously distinguished between surprise and suspense. Surprise is a bomb suddenly going off. Suspense is showing the audience the bomb under the table and letting them watch the characters have a normal conversation, unaware of their impending doom.</p>
-      <h3>Techniques for Tension:</h3>
+      <h2>Sztuka Napięcia</h2>
+      <p>Alfred Hitchcock słynnie rozróżnił niespodziankę od napięcia. Niespodzianka to bomba, która nagle wybucha. Napięcie to pokazanie publiczności bomby pod stołem i pozwolenie im obserwować, jak postacie prowadzą normalną rozmowę, nieświadome swojego zbliżającego się losu.</p>
+      <h3>Techniki Budowania Napięcia:</h3>
       <ul>
-        <li><strong>Dramatic Irony:</strong> Let the audience know more than the characters. The reader's knowledge of the danger creates a powerful sense of helplessness and anticipation.</li>
-        <li><strong>The Ticking Clock:</strong> Introduce a deadline. The protagonist must find the antidote, defuse the bomb, or uncover the truth before time runs out.</li>
-        <li><strong>Pacing:</strong> Use short, punchy sentences to accelerate action. Conversely, use long, descriptive passages to slow time down, making the reader linger in a moment of dread.</li>
+        <li><strong>Ironia dramatyczna:</strong> Pozwól publiczności wiedzieć więcej niż postacie. Wiedza czytelnika o niebezpieczeństwie tworzy potężne poczucie bezradności i oczekiwania.</li>
+        <li><strong>Tykający zegar:</strong> Wprowadź ostateczny termin. Bohater musi znaleźć antidotum, rozbroić bombę lub odkryć prawdę, zanim skończy się czas.</li>
+        <li><strong>Tempo:</strong> Używaj krótkich, zwięzłych zdań, aby przyspieszyć akcję. I odwrotnie, używaj długich, opisowych fragmentów, aby spowolnić czas, zmuszając czytelnika do dłuższego przebywania w chwili grozy.</li>
       </ul>
-      <p>Mastering suspense is about controlling the flow of information and playing with the audience's emotions, making them active participants in the unfolding drama.</p>
+      <p>Opanowanie napięcia polega na kontrolowaniu przepływu informacji i igraniu z emocjami publiczności, czyniąc ich aktywnymi uczestnikami rozwijającego się dramatu.</p>
     `,
   },
   {
     id: '3',
-    title: 'Creating a Memorable Antagonist',
+    title: 'Tworzenie Zapamiętywalnego Antagonisty',
     featuredImageUrl: 'https://picsum.photos/seed/villain/800/400',
-    publishDate: 'Sep 15, 2025',
+    publishDate: '15 Wrz, 2025',
     readTime: 5,
-    excerpt: 'Your hero is only as good as your villain. A flat, generic antagonist leads to a boring story. A compelling villain is the hero of their own story, with motivations that are understandable, if not justifiable.',
+    excerpt: 'Twój bohater jest tak dobry, jak jego przeciwnik. Płaski, generyczny antagonista prowadzi do nudnej historii. Przekonujący złoczyńca jest bohaterem własnej historii, z motywacjami, które są zrozumiałe, jeśli nie usprawiedliwione.',
     content: `
-      <h2>The Hero of Their Own Story</h2>
-      <p>The most compelling villains don't see themselves as evil. They believe their actions are justified, necessary, or even righteous. Their worldview is internally consistent, even if it's morally skewed from our perspective.</p>
-      <h3>Crafting a Better Villain:</h3>
+      <h2>Bohater Własnej Historii</h2>
+      <p>Najbardziej przekonujący złoczyńcy nie postrzegają siebie jako złych. Wierzą, że ich działania są uzasadnione, konieczne, a nawet słuszne. Ich światopogląd jest wewnętrznie spójny, nawet jeśli jest moralnie wypaczony z naszej perspektywy.</p>
+      <h3>Tworzenie Lepszego Złoczyńcy:</h3>
       <ul>
-        <li><strong>Give them a Point:</strong> A good villain's argument should have a sliver of truth. It should make the reader, and the hero, question their own convictions.</li>
-        <li><strong>Make them Proactive:</strong> The villain should drive the plot. They are the ones with the plan, the ones who create the central conflict that the hero must react to.</li>
-        <li><strong>Create a Connection:</strong> The antagonist should be a dark mirror of the protagonist. They might share a similar backstory, goal, or methodology, forcing the hero to confront their own potential for darkness.</li>
+        <li><strong>Daj im rację:</strong> Argumentacja dobrego złoczyńcy powinna zawierać ziarno prawdy. Powinna sprawić, że czytelnik i bohater zakwestionują własne przekonania.</li>
+        <li><strong>Uczyń ich proaktywnymi:</strong> Złoczyńca powinien napędzać fabułę. To oni mają plan, to oni tworzą centralny konflikt, na który bohater musi reagować.</li>
+        <li><strong>Stwórz połączenie:</strong> Antagonista powinien być mrocznym odbiciem protagonisty. Mogą dzielić podobną przeszłość, cel lub metodologię, zmuszając bohatera do konfrontacji z własnym potencjałem do czynienia zła.</li>
       </ul>
-      <p>A well-written antagonist elevates the stakes, deepens the theme, and creates a conflict that resonates long after the final page is turned.</p>
+      <p>Dobrze napisany antagonista podnosi stawkę, pogłębia temat i tworzy konflikt, który rezonuje długo po przewróceniu ostatniej strony.</p>
     `,
   },
 ];

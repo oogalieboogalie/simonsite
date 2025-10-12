@@ -24,9 +24,9 @@ const Header: React.FC<HeaderProps> = ({ creatorName }) => {
           </a>
           <nav>
             <ul className="flex space-x-6 md:space-x-8 text-lg font-medium text-gray-300">
-              <li><a href="#about" className="hover:text-red-500 transition-colors">About</a></li>
-              <li><a href="#projects" className="hover:text-red-500 transition-colors">Stories</a></li>
-              <li><a href="#blog" className="hover:text-red-500 transition-colors">Dispatches</a></li>
+              <li><a href="#about" className="hover:text-red-500 transition-colors">O mnie</a></li>
+              <li><a href="#projects" className="hover:text-red-500 transition-colors">Historie</a></li>
+              <li><a href="#blog" className="hover:text-red-500 transition-colors">Zapiski</a></li>
             </ul>
           </nav>
         </div>
