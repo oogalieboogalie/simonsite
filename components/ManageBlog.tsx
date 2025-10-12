@@ -1,6 +1,7 @@
 
 import React, { useState } from 'react';
 import { BlogPost } from '../types';
+import ImageUpload from './ImageUpload';
 
 interface ManageBlogProps {
   blogPosts: BlogPost[];
@@ -24,6 +25,10 @@ const ManageBlog: React.FC<ManageBlogProps> = ({ blogPosts, setBlogPosts }) => {
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value, type } = e.target;
     setFormData(prev => ({ ...prev, [name]: type === 'number' ? parseInt(value, 10) : value }));
+  };
+
+  const handleImageChange = (name: string, value: string) => {
+    setFormData(prev => ({ ...prev, [name]: value }));
   };
 
   const handleEdit = (post: BlogPost) => {
@@ -72,7 +77,7 @@ const ManageBlog: React.FC<ManageBlogProps> = ({ blogPosts, setBlogPosts }) => {
             <h3 className="text-xl font-bold mb-6">{editingPost ? 'Edytuj Wpis' : 'Dodaj Nowy Wpis'}</h3>
             <form onSubmit={handleSubmit} className="space-y-4">
               <InputField name="title" label="Tytuł" value={formData.title} onChange={handleInputChange} />
-              <InputField name="featuredImageUrl" label="URL Obrazka Wyróżniającego" value={formData.featuredImageUrl} onChange={handleInputChange} />
+              <ImageUpload name="featuredImageUrl" label="Obrazek Wyróżniający" value={formData.featuredImageUrl} onChange={handleImageChange} />
               <div className="grid grid-cols-2 gap-4">
                  <InputField name="publishDate" label="Data Publikacji" value={formData.publishDate} onChange={handleInputChange} type="date"/>
                  <InputField name="readTime" label="Czas Czytania (minuty)" value={String(formData.readTime)} onChange={handleInputChange} type="number"/>
